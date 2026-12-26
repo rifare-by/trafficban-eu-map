@@ -2,7 +2,7 @@
   "source": "Nakordoni + published recurring rules",
   "attribution": "Nakordoni data and cited national rules",
   "source_url": "https://nakordoni.eu/en/developers/docs/truck-bans",
-  "generated_at": "2026-12-26T13:03:04.030Z",
+  "generated_at": "2026-12-26T21:50:03.207Z",
   "window": {
     "from": "2026-12-26",
     "to": "2027-01-01",
@@ -51,7 +51,7 @@
       "returned": 2,
       "total_available": 2,
       "truncated": false,
-      "extracted": 7,
+      "extracted": 5,
       "window": {
         "from": "2026-12-26",
         "to": "2027-01-01",
@@ -262,12 +262,6 @@
       "restriction_type": "Holiday",
       "restriction_details": "St. Stephen's Day",
       "min_weight_tons": null
-    },
-    {
-      "date": "2026-12-26",
-      "time_from": "08:00",
-      "time_until": "22:00",
-      "country_code": "PL"
     },
     {
       "country_code": "AT",
