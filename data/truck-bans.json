@@ -2,7 +2,7 @@
   "source": "Nakordoni + published recurring rules",
   "attribution": "Nakordoni data and cited national rules",
   "source_url": "https://nakordoni.eu/en/developers/docs/truck-bans",
-  "generated_at": "2026-12-26T05:53:21.424Z",
+  "generated_at": "2026-12-26T13:03:04.030Z",
   "window": {
     "from": "2026-12-26",
     "to": "2027-01-01",
@@ -51,7 +51,7 @@
       "returned": 2,
       "total_available": 2,
       "truncated": false,
-      "extracted": 5,
+      "extracted": 7,
       "window": {
         "from": "2026-12-26",
         "to": "2027-01-01",
@@ -656,6 +656,12 @@
       "restriction_type": "Holiday",
       "restriction_details": "New Year's Day",
       "min_weight_tons": null
+    },
+    {
+      "date": "2027-01-01",
+      "time_from": "08:00",
+      "time_until": "22:00",
+      "country_code": "PL"
     }
   ]
 }
