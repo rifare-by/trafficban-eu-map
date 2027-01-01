@@ -2,7 +2,7 @@
   "source": "Nakordoni + published recurring rules",
   "attribution": "Nakordoni data and cited national rules",
   "source_url": "https://nakordoni.eu/en/developers/docs/truck-bans",
-  "generated_at": "2027-01-01T06:55:13.723Z",
+  "generated_at": "2027-01-01T19:52:29.297Z",
   "window": {
     "from": "2027-01-01",
     "to": "2027-01-07",
@@ -51,7 +51,7 @@
       "returned": 1,
       "total_available": 1,
       "truncated": false,
-      "extracted": 3,
+      "extracted": 4,
       "window": {
         "from": "2027-01-01",
         "to": "2027-01-07",
